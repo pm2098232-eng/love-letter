@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#241711">
+<title>رسالة إليكِ 🤎</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#f7e9d8;--muted:#d7bda4;--gold:#d7ad7b;--brown:#241711;--panel:rgba(38,24,18,.78)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#1d120e;color:var(--ink);font-family:Cairo, sans-serif;overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.flake{position:absolute;top:-15px;color:#fff8ef;text-shadow:0 0 8px #fff;animation:fall linear infinite;opacity:.8}
+@keyframes fall{to{transform:translateY(110vh) translateX(35px) rotate(360deg)}}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:30px 18px;position:relative;background:linear-gradient(180deg,rgba(23,13,9,.30),rgba(23,13,9,.82)),url('assets/background.jpg') center 54%/cover}
+.hero:after{content:"";position:absolute;inset:12px;border:1px solid #e5c6a44d;pointer-events:none}
+.hero-content{position:relative;z-index:2;max-width:650px}.eyebrow{color:#f0d4b4;letter-spacing:2px;font-size:.85rem}
+h1,h2,.letter-title{font-family:Amiri,serif;font-weight:700}h1{font-size:clamp(2.5rem,8vw,5rem);line-height:1.2;margin:12px 0;color:#fff0df;text-shadow:0 3px 22px #160c08}
+.hero p{font-size:1.05rem;color:#f1dfcc}
+.envelope-wrap{margin:42px auto 10px;cursor:pointer;display:grid;place-items:center;transition:.25s}.envelope-wrap:hover{transform:translateY(-5px)}
+.envelope{width:190px;height:125px;background:#c99c6d;position:relative;border-radius:5px;box-shadow:0 15px 40px #0008;display:grid;place-items:center}
+.envelope:before{content:"";position:absolute;inset:0;background:#dfb98e;clip-path:polygon(0 0,50% 58%,100% 0);transform-origin:top;transition:.5s;z-index:2}
+.envelope:after{content:"";position:absolute;inset:0;background:#b98658;clip-path:polygon(0 100%,50% 48%,100% 100%)}
+.seal{z-index:3;width:34px;height:34px;border-radius:50%;background:#704533;color:#f8dfc2;display:grid;place-items:center;font-size:19px}
+.open-hint{font-size:.9rem;color:#f3ddc5;margin-top:18px}
+.btn{border:1px solid #d8b58e;color:#f9e9d8;background:#6c4934;padding:11px 22px;border-radius:30px;font:inherit;cursor:pointer;transition:.2s}.btn:hover{background:#896044;transform:translateY(-1px)}
+main{max-width:850px;margin:auto;padding:34px 18px 80px}.page{min-height:80vh;display:flex;align-items:center;justify-content:center;padding:45px 0;scroll-margin-top:25px}
+.paper{width:100%;background:linear-gradient(145deg,rgba(76,48,34,.92),rgba(38,24,18,.95));border:1px solid #c99d704d;border-radius:22px;padding:clamp(25px,6vw,55px);box-shadow:0 18px 60px #0005;position:relative}
+.paper:before{content:"";position:absolute;inset:9px;border:1px solid #d4ae8540;border-radius:16px;pointer-events:none}
+.paper h2{font-size:clamp(2rem,6vw,3.2rem);color:#f0cda7;margin:0 0 18px}
+.message{white-space:pre-wrap;line-height:2.2;font-size:1.12rem;color:#f7e9db;min-height:70px}
+.nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.songbox{margin-top:22px;padding:20px;border-radius:16px;background:#170f0c88;border:1px solid #d7ad7b44}
+.songbox a{color:#f0cda7;word-break:break-all}.song-frame{width:100%;height:170px;border:0;border-radius:12px;margin-top:12px}
+footer{text-align:center;color:#b99b7e;padding:25px;font-size:.85rem}
+#editToggle{position:fixed;z-index:10;left:14px;bottom:14px;border-radius:50px;background:#f0dfcc;color:#3b2418;border:0;box-shadow:0 4px 20px #0006;padding:10px 16px;font:600 13px Cairo;cursor:pointer}
+#editor{display:none;position:fixed;z-index:20;inset:0;background:#090604d9;overflow:auto;padding:18px}
+.editor-card{max-width:700px;margin:20px auto;background:#2b1b14;border:1px solid #bd9167;border-radius:18px;padding:22px}
+.editor-card h2{font-family:Amiri;color:#f0cda7;font-size:2rem;margin:0 0 12px}
+label{display:block;margin:13px 0 6px;color:#e5c8a8}input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #9b7456;background:#1c120e;color:#fff2e4;font:inherit}textarea{min-height:115px;resize:vertical}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.status{color:#e7c99f;font-size:.9rem;min-height:25px}.small{font-size:.8rem;color:#c4a88e;line-height:1.8}
+@media(max-width:520px){.envelope{width:160px;height:108px}.paper{padding:28px 22px}.message{font-size:1.02rem}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+<section class="hero" id="home"><div class="hero-content">
+<div class="eyebrow">إلى أجمل صدفة في حياتي</div>
+<h1 id="heroTitle">رسالة دافئة في ليلة شتوية</h1>
+<p id="heroSubtitle">هناك كلام لا يعرف طريقه إلا إلى قلبكِ…</p>
+<div class="envelope-wrap" id="openLetter" role="button" tabindex="0" aria-label="افتحي الرسالة">
+<div class="envelope"><div class="seal">♥</div></div><div class="open-hint">اضغطي على الظرف لفتح رسالتكِ</div>
+</div>
+</div></section>
+<main>
+<section class="page" id="heart"><article class="paper">
+<div class="eyebrow">من قلبي إليكِ</div><h2 id="heartTitle">أشياء أريد أن تعرفيها</h2>
+<div class="message" id="heartText">كل ما أتمناه أن تعرفي كم أنتِ جميلة في عيني، وكم يطمئن قلبي حين أفكر بكِ. حتى في الأيام البعيدة، هناك جزء مني يبتسم لمجرد أنكِ موجودة في هذا العالم.</div>
+<div class="nav"><button class="btn" onclick="go('last')">إلى الرسالة الأخيرة ♥</button><button class="btn" onclick="go('home')">العودة للبداية</button></div>
+</article></section>
+<section class="page" id="last"><article class="paper">
+<div class="eyebrow">وقبل أن تنتهي الحكاية…</div><h2 id="lastTitle">حضن أخير، ولو بالكلمات</h2>
+<div class="message" id="lastText">لو كان بإمكاني الآن، لضممتكِ إلى قلبي طويلاً، دون أن أقول شيئاً. أريدكِ أن تشعري أن المسافة لا تغيّر مكانكِ، وأن لكِ دائماً حضناً ينتظركِ مهما طال الطريق.</div>
+<div class="songbox"><h2 id="songTitle" style="font-size:1.8rem;margin:0 0 8px">هذه الأغنية تذكّرني بكِ</h2><div id="songArea">أضيفي رابط أغنيتكِ من لوحة التعديل.</div></div>
+<div class="nav"><button class="btn" onclick="go('heart')">العودة للرسالة</button><button class="btn" onclick="go('home')">من البداية</button></div>
+</article></section>
+</main>
+<footer>صُنعت بكل الحب، لكِ وحدكِ 🤎</footer>
+<button id="editToggle" onclick="openEditor()">⚙ التعديل</button>
+<div id="editor"><div class="editor-card">
+<h2>مساحة تعديل رسالتكِ 🤎</h2><div id="loginArea">
+<p class="small">سجّل الدخول بالبريد وكلمة المرور الخاصة بحسابك لتعديل الموقع ونشر التغييرات للجميع.</p>
+<label>البريد الإلكتروني</label><input id="email" type="email" autocomplete="username" placeholder="you@example.com">
+<label>كلمة المرور</label><input id="password" type="password" autocomplete="current-password">
+<div class="row"><button class="btn" onclick="login()">دخول إلى وضع التعديل</button><button class="btn" onclick="closeEditor()">إغلاق</button></div>
+</div>
+<div id="editArea" style="display:none">
+<label>عنوان صفحة البداية</label><input id="fHeroTitle">
+<label>الجملة تحت العنوان</label><input id="fHeroSubtitle">
+<label>عنوان رسالة القلب</label><input id="fHeartTitle">
+<label>كلام من القلب</label><textarea id="fHeartText"></textarea>
+<label>عنوان الحضن الأخير</label><input id="fLastTitle">
+<label>رسالة الحضن الأخير</label><textarea id="fLastText"></textarea>
+<label>عنوان الأغنية</label><input id="fSongTitle">
+<label>رابط الأغنية (YouTube أو Spotify أو رابط MP3)</label><input id="fSongUrl" type="url" placeholder="https://...">
+<div class="row"><button class="btn" onclick="savePublish()">حفظ ونشر التغييرات</button><button class="btn" onclick="logout()">تسجيل الخروج</button><button class="btn" onclick="closeEditor()">إغلاق</button></div>
+<div class="status" id="status"></div>
+</div>
+<p class="small">ملاحظة: يلزم إعداد Firebase مرة واحدة كما هو موضح في ملف التعليمات حتى تعمل المزامنة بين هاتفك وهاتفها. التعديلات المنشورة تظهر عند فتح الموقع أو تحديثه.</p>
+</div></div>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {getFirestore, doc, getDoc, setDoc, onSnapshot} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+// ألصق إعدادات مشروع Firebase هنا بعد إنشائه (راجع README).
+const firebaseConfig = {
+  apiKey: "ضع_API_KEY_هنا",
+  authDomain: "ضع_PROJECT_ID_هنا.firebaseapp.com",
+  projectId: "ضع_PROJECT_ID_هنا",
+  appId: "ضع_APP_ID_هنا"
+};
+const configured = !firebaseConfig.apiKey.startsWith("ضع_");
+let auth=null, db=null, currentUser=null, unsubscribe=null;
+const defaults={
+ heroTitle:"رسالة دافئة في ليلة شتوية",
+ heroSubtitle:"هناك كلام لا يعرف طريقه إلا إلى قلبكِ…",
+ heartTitle:"أشياء أريد أن تعرفيها",
+ heartText:document.getElementById("heartText").textContent,
+ lastTitle:"حضن أخير، ولو بالكلمات",
+ lastText:document.getElementById("lastText").textContent,
+ songTitle:"هذه الأغنية تذكّرني بكِ", songUrl:""
+};
+let content={...defaults};
+const $=id=>document.getElementById(id);
+function render(c){
+ content={...defaults,...c};
+ ["heroTitle","heroSubtitle","heartTitle","heartText","lastTitle","lastText","songTitle"].forEach(k=>$(k).textContent=content[k]||"");
+ $("songArea").innerHTML="";
+ const url=(content.songUrl||"").trim();
+ if(!url){$("songArea").textContent="أضيفي رابط أغنيتكِ من لوحة التعديل.";return;}
+ if(/youtube\.com|youtu\.be/.test(url)){
+   let id="";try{const u=new URL(url);id=u.hostname.includes("youtu.be")?u.pathname.slice(1):(u.searchParams.get("v")||u.pathname.split("/").pop());}catch{}
+   if(id){const frame=document.createElement("iframe");frame.className="song-frame";frame.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id);frame.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";frame.allowFullscreen=true;$("songArea").append(frame);}
+ }
+ if(/\.mp3(\?.*)?$/i.test(url)){const a=document.createElement("audio");a.controls=true;a.src=url;a.style.width="100%";$("songArea").append(a);}
+ const link=document.createElement("a");link.href=url;link.target="_blank";link.rel="noopener";link.textContent="فتح الأغنية في موقعها";$("songArea").append(link);
+}
+render(defaults);
+function setStatus(s){$("status").textContent=s;}
+if(configured){
+ const app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);
+ onAuthStateChanged(auth,user=>{currentUser=user;if(user){$("loginArea").style.display="none";$("editArea").style.display="block";fillForm();}else{$("loginArea").style.display="block";$("editArea").style.display="none";}});
+ const ref=doc(db,"site","message");
+ onSnapshot(ref,snap=>{if(snap.exists())render(snap.data());});
+}else{
+ $("status").textContent="أكمل إعداد Firebase لتفعيل النشر السحابي.";
+}
+function fillForm(){Object.keys(defaults).forEach(k=>{const el=$("f"+k[0].toUpperCase()+k.slice(1));if(el)el.value=content[k]||"";});}
+window.openEditor=()=>{$("editor").style.display="block";};
+window.closeEditor=()=>{$("editor").style.display="none";};
+window.login=async()=>{if(!configured){alert("أكمل إعداد Firebase أولاً حسب ملف README.");return;}try{await signInWithEmailAndPassword(auth,$("email").value,$("password").value);setStatus("تم تسجيل الدخول.");}catch(e){alert("تعذر تسجيل الدخول. تحقق من البريد وكلمة المرور وإعداد Firebase.");}};
+window.logout=async()=>{if(auth)await signOut(auth);};
+window.savePublish=async()=>{
+ if(!configured||!currentUser){setStatus("يجب تسجيل الدخول بعد إعداد Firebase.");return;}
+ const next={heroTitle:$("fHeroTitle").value,heroSubtitle:$("fHeroSubtitle").value,heartTitle:$("fHeartTitle").value,heartText:$("fHeartText").value,lastTitle:$("fLastTitle").value,lastText:$("fLastText").value,songTitle:$("fSongTitle").value,songUrl:$("fSongUrl").value};
+ try{await setDoc(doc(db,"site","message"),next);render(next);setStatus("تم الحفظ والنشر بنجاح 🤎");}catch(e){setStatus("لم يتم النشر. تحقق من صلاحيات Firestore.");}
+};
+window.go=id=>document.getElementById(id).scrollIntoView({behavior:"smooth"});
+$("openLetter").addEventListener("click",()=>go("heart"));
+$("openLetter").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go("heart");}});
+const snow=$("snow");for(let i=0;i<55;i++){const f=document.createElement("span");f.className="flake";f.textContent="❄";f.style.left=Math.random()*100+"%";f.style.fontSize=(8+Math.random()*12)+"px";f.style.animationDuration=(8+Math.random()*13)+"s";f.style.animationDelay=(-Math.random()*18)+"s";snow.append(f);}
+</script>
+</body></html>
